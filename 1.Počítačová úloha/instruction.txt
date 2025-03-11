@@ -1,0 +1,12 @@
+Usage: 
+python3 main.py <maze_file> <algorithm> [--step]
+
+algorithm:
+	bfs
+	dfs
+	random
+	greedy
+	a_star
+
+--step
+	show step by step visualization
